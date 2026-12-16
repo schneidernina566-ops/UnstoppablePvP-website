@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>UnstoppablePvP</title>
+<meta name="claude:search" content="Website für den Minecraft-Server UnstoppablePvP. Erklärt /dupe, Shop, OP Mace und OP Speer, Herzen, Befehle und Regeln. Dunkles Design in Lila mit Pixel-Schriftzug.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="UnstoppablePvP: Dupe-PvP-Server für Minecraft Java 1.21.11 mit OP Mace, OP Speer und 5 Herzen.">
+<style>
+/* Plan: dunkles Violett, Amethyst als Akzent, Pixel-Schriftzug, Waffenleiter als Herzstück */
+:root{color-scheme:dark;--bg:#120c1c;--panel:#1d1430;--line:#38285a;--text:#eee8f8;--mute:#ac9fc4;--accent:#b36bff;--heart:#ff4766;
+--mono:ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--body)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h2{font:700 1.45rem/1.2 var(--mono);margin:0 0 6px;text-wrap:balance}
+h3{font:700 1rem var(--mono);margin:0 0 6px}
+section{padding:56px 0 0;scroll-margin-top:12px}
+p{margin:0 0 14px;max-width:65ch}
+.mute{color:var(--mute)}
+code{font-family:var(--mono);color:var(--accent);white-space:nowrap}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><p style="padding:12px 16px;margin:0"><a href="../" style="color:#c7a6e8">← Zur Startseite</a></p>
+<style>
+nav{border-bottom:2px solid var(--line);font:600 .9rem var(--mono)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:14px;padding-bottom:14px}
+nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--text)}
+header{padding:56px 0 8px}
+h1{margin:0 0 20px}
+h1 svg{display:block;max-width:100%;height:auto}
+.w1{width:100%}.w2{width:27.5%;margin-top:14px}
+svg .sh{fill:#4b1f80}.w1 .fg{fill:var(--text)}.w2 .fg{fill:var(--accent)}
+.join{margin-top:28px;border:2px solid var(--accent);background:var(--panel);padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;box-shadow:6px 6px 0 #4b1f80}
+.join small{display:block;color:var(--mute)}
+.join strong{font:700 1.35rem var(--mono);overflow-wrap:anywhere}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:700 .95rem var(--mono);padding:10px 16px;border:2px solid var(--accent);background:var(--accent);color:#1a0b2e;cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;color:var(--text)}
+.btn[hidden]{display:none}
+</style>
+<nav aria-label="Seite"><div class="wrap"><a href="#dupen">Dupen</a><a href="#waffen">Waffen</a><a href="#herzen">Herzen</a><a href="#befehle">Befehle</a><a href="#regeln">Regeln</a><a href="#team">Team</a><a href="#mitspielen">Mitspielen</a></div></nav>
+<header><div class="wrap">
+<h1 aria-label="UnstoppablePvP"><svg class="w1" viewBox="0 0 66 8" aria-hidden="true" shape-rendering="crispEdges"><path class="sh" d="M0.6 0.6h1.02v1.02h-1.02zM4.6 0.6h1.02v1.02h-1.02zM0.6 1.6h1.02v1.02h-1.02zM4.6 1.6h1.02v1.02h-1.02zM0.6 2.6h1.02v1.02h-1.02zM4.6 2.6h1.02v1.02h-1.02zM0.6 3.6h1.02v1.02h-1.02zM4.6 3.6h1.02v1.02h-1.02zM0.6 4.6h1.02v1.02h-1.02zM4.6 4.6h1.02v1.02h-1.02zM0.6 5.6h1.02v1.02h-1.02zM4.6 5.6h1.02v1.02h-1.02zM1.6 6.6h1.02v1.02h-1.02zM2.6 6.6h1.02v1.02h-1.02zM3.6 6.6h1.02v1.02h-1.02zM6.6 0.6h1.02v1.02h-1.02zM10.6 0.6h1.02v1.02h-1.02zM6.6 1.6h1.02v1.02h-1.02zM7.6 1.6h1.02v1.02h-1.02zM10.6 1.6h1.02v1.02h-1.02zM6.6 2.6h1.02v1.02h-1.02zM7.6 2.6h1.02v1.02h-1.02zM10.6 2.6h1.02v1.02h-1.02zM6.6 3.6h1.02v1.02h-1.02zM8.6 3.6h1.02v1.02h-1.02zM10.6 3.6h1.02v1.02h-1.02zM6.6 4.6h1.02v1.02h-1.02zM9.6 4.6h1.02v1.02h-1.02zM10.6 4.6h1.02v1.02h-1.02zM6.6 5.6h1.02v1.02h-1.02zM9.6 5.6h1.02v1.02h-1.02zM10.6 5.6h1.02v1.02h-1.02zM6.6 6.6h1.02v1.02h-1.02zM10.6 6.6h1.02v1.02h-1.02zM13.6 0.6h1.02v1.02h-1.02zM14.6 0.6h1.02v1.02h-1.02zM15.6 0.6h1.02v1.02h-1.02zM16.6 0.6h1.02v1.02h-1.02zM12.6 1.6h1.02v1.02h-1.02zM12.6 2.6h1.02v1.02h-1.02zM13.6 3.6h1.02v1.02h-1.02zM14.6 3.6h1.02v1.02h-1.02zM15.6 3.6h1.02v1.02h-1.02zM16.6 4.6h1.02v1.02h-1.02zM16.6 5.6h1.02v1.02h-1.02zM12.6 6.6h1.02v1.02h-1.02zM13.6 6.6h1.02v1.02h-1.02zM14.6 6.6h1.02v1.02h-1.02zM15.6 6.6h1.02v1.02h-1.02zM18.6 0.6h1.02v1.02h-1.02zM19.6 0.6h1.02v1.02h-1.02zM20.6 0.6h1.02v1.02h-1.02zM21.6 0.6h1.02v1.02h-1.02zM22.6 0.6h1.02v1.02h-1.02zM20.6 1.6h1.02v1.02h-1.02zM20.6 2.6h1.02v1.02h-1.02zM20.6 3.6h1.02v1.02h-1.02zM20.6 4.6h1.02v1.02h-1.02zM20.6 5.6h1.02v1.02h-1.02zM20.6 6.6h1.02v1.02h-1.02zM25.6 0.6h1.02v1.02h-1.02zM26.6 0.6h1.02v1.02h-1.02zM27.6 0.6h1.02v1.02h-1.02zM24.6 1.6h1.02v1.02h-1.02zM28.6 1.6h1.02v1.02h-1.02zM24.6 2.6h1.02v1.02h-1.02zM28.6 2.6h1.02v1.02h-1.02zM24.6 3.6h1.02v1.02h-1.02zM28.6 3.6h1.02v1.02h-1.02zM24.6 4.6h1.02v1.02h-1.02zM28.6 4.6h1.02v1.02h-1.02zM24.6 5.6h1.02v1.02h-1.02zM28.6 5.6h1.02v1.02h-1.02zM25.6 6.6h1.02v1.02h-1.02zM26.6 6.6h1.02v1.02h-1.02zM27.6 6.6h1.02v1.02h-1.02zM30.6 0.6h1.02v1.02h-1.02zM31.6 0.6h1.02v1.02h-1.02zM32.6 0.6h1.02v1.02h-1.02zM33.6 0.6h1.02v1.02h-1.02zM30.6 1.6h1.02v1.02h-1.02zM34.6 1.6h1.02v1.02h-1.02zM30.6 2.6h1.02v1.02h-1.02zM34.6 2.6h1.02v1.02h-1.02zM30.6 3.6h1.02v1.02h-1.02zM31.6 3.6h1.02v1.02h-1.02zM32.6 3.6h1.02v1.02h-1.02zM33.6 3.6h1.02v1.02h-1.02zM30.6 4.6h1.02v1.02h-1.02zM30.6 5.6h1.02v1.02h-1.02zM30.6 6.6h1.02v1.02h-1.02zM36.6 0.6h1.02v1.02h-1.02zM37.6 0.6h1.02v1.02h-1.02zM38.6 0.6h1.02v1.02h-1.02zM39.6 0.6h1.02v1.02h-1.02zM36.6 1.6h1.02v1.02h-1.02zM40.6 1.6h1.02v1.02h-1.02zM36.6 2.6h1.02v1.02h-1.02zM40.6 2.6h1.02v1.02h-1.02zM36.6 3.6h1.02v1.02h-1.02zM37.6 3.6h1.02v1.02h-1.02zM38.6 3.6h1.02v1.02h-1.02zM39.6 3.6h1.02v1.02h-1.02zM36.6 4.6h1.02v1.02h-1.02zM36.6 5.6h1.02v1.02h-1.02zM36.6 6.6h1.02v1.02h-1.02zM43.6 0.6h1.02v1.02h-1.02zM44.6 0.6h1.02v1.02h-1.02zM45.6 0.6h1.02v1.02h-1.02zM42.6 1.6h1.02v1.02h-1.02zM46.6 1.6h1.02v1.02h-1.02zM42.6 2.6h1.02v1.02h-1.02zM46.6 2.6h1.02v1.02h-1.02zM42.6 3.6h1.02v1.02h-1.02zM43.6 3.6h1.02v1.02h-1.02zM44.6 3.6h1.02v1.02h-1.02zM45.6 3.6h1.02v1.02h-1.02zM46.6 3.6h1.02v1.02h-1.02zM42.6 4.6h1.02v1.02h-1.02zM46.6 4.6h1.02v1.02h-1.02zM42.6 5.6h1.02v1.02h-1.02zM46.6 5.6h1.02v1.02h-1.02zM42.6 6.6h1.02v1.02h-1.02zM46.6 6.6h1.02v1.02h-1.02zM48.6 0.6h1.02v1.02h-1.02zM49.6 0.6h1.02v1.02h-1.02zM50.6 0.6h1.02v1.02h-1.02zM51.6 0.6h1.02v1.02h-1.02zM48.6 1.6h1.02v1.02h-1.02zM52.6 1.6h1.02v1.02h-1.02zM48.6 2.6h1.02v1.02h-1.02zM52.6 2.6h1.02v1.02h-1.02zM48.6 3.6h1.02v1.02h-1.02zM49.6 3.6h1.02v1.02h-1.02zM50.6 3.6h1.02v1.02h-1.02zM51.6 3.6h1.02v1.02h-1.02zM48.6 4.6h1.02v1.02h-1.02zM52.6 4.6h1.02v1.02h-1.02zM48.6 5.6h1.02v1.02h-1.02zM52.6 5.6h1.02v1.02h-1.02zM48.6 6.6h1.02v1.02h-1.02zM49.6 6.6h1.02v1.02h-1.02zM50.6 6.6h1.02v1.02h-1.02zM51.6 6.6h1.02v1.02h-1.02zM54.6 0.6h1.02v1.02h-1.02zM54.6 1.6h1.02v1.02h-1.02zM54.6 2.6h1.02v1.02h-1.02zM54.6 3.6h1.02v1.02h-1.02zM54.6 4.6h1.02v1.02h-1.02zM54.6 5.6h1.02v1.02h-1.02zM54.6 6.6h1.02v1.02h-1.02zM55.6 6.6h1.02v1.02h-1.02zM56.6 6.6h1.02v1.02h-1.02zM57.6 6.6h1.02v1.02h-1.02zM58.6 6.6h1.02v1.02h-1.02zM60.6 0.6h1.02v1.02h-1.02zM61.6 0.6h1.02v1.02h-1.02zM62.6 0.6h1.02v1.02h-1.02zM63.6 0.6h1.02v1.02h-1.02zM64.6 0.6h1.02v1.02h-1.02zM60.6 1.6h1.02v1.02h-1.02zM60.6 2.6h1.02v1.02h-1.02zM60.6 3.6h1.02v1.02h-1.02zM61.6 3.6h1.02v1.02h-1.02zM62.6 3.6h1.02v1.02h-1.02zM63.6 3.6h1.02v1.02h-1.02zM60.6 4.6h1.02v1.02h-1.02zM60.6 5.6h1.02v1.02h-1.02zM60.6 6.6h1.02v1.02h-1.02zM61.6 6.6h1.02v1.02h-1.02zM62.6 6.6h1.02v1.02h-1.02zM63.6 6.6h1.02v1.02h-1.02zM64.6 6.6h1.02v1.02h-1.02z"/><path class="fg" d="M0 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM0 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM4 5h1.02v1.02h-1.02zM1 6h1.02v1.02h-1.02zM2 6h1.02v1.02h-1.02zM3 6h1.02v1.02h-1.02zM6 0h1.02v1.02h-1.02zM10 0h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM7 1h1.02v1.02h-1.02zM10 1h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM7 2h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM8 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02zM6 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM10 4h1.02v1.02h-1.02zM6 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM10 5h1.02v1.02h-1.02zM6 6h1.02v1.02h-1.02zM10 6h1.02v1.02h-1.02zM13 0h1.02v1.02h-1.02zM14 0h1.02v1.02h-1.02zM15 0h1.02v1.02h-1.02zM16 0h1.02v1.02h-1.02zM12 1h1.02v1.02h-1.02zM12 2h1.02v1.02h-1.02zM13 3h1.02v1.02h-1.02zM14 3h1.02v1.02h-1.02zM15 3h1.02v1.02h-1.02zM16 4h1.02v1.02h-1.02zM16 5h1.02v1.02h-1.02zM12 6h1.02v1.02h-1.02zM13 6h1.02v1.02h-1.02zM14 6h1.02v1.02h-1.02zM15 6h1.02v1.02h-1.02zM18 0h1.02v1.02h-1.02zM19 0h1.02v1.02h-1.02zM20 0h1.02v1.02h-1.02zM21 0h1.02v1.02h-1.02zM22 0h1.02v1.02h-1.02zM20 1h1.02v1.02h-1.02zM20 2h1.02v1.02h-1.02zM20 3h1.02v1.02h-1.02zM20 4h1.02v1.02h-1.02zM20 5h1.02v1.02h-1.02zM20 6h1.02v1.02h-1.02zM25 0h1.02v1.02h-1.02zM26 0h1.02v1.02h-1.02zM27 0h1.02v1.02h-1.02zM24 1h1.02v1.02h-1.02zM28 1h1.02v1.02h-1.02zM24 2h1.02v1.02h-1.02zM28 2h1.02v1.02h-1.02zM24 3h1.02v1.02h-1.02zM28 3h1.02v1.02h-1.02zM24 4h1.02v1.02h-1.02zM28 4h1.02v1.02h-1.02zM24 5h1.02v1.02h-1.02zM28 5h1.02v1.02h-1.02zM25 6h1.02v1.02h-1.02zM26 6h1.02v1.02h-1.02zM27 6h1.02v1.02h-1.02zM30 0h1.02v1.02h-1.02zM31 0h1.02v1.02h-1.02zM32 0h1.02v1.02h-1.02zM33 0h1.02v1.02h-1.02zM30 1h1.02v1.02h-1.02zM34 1h1.02v1.02h-1.02zM30 2h1.02v1.02h-1.02zM34 2h1.02v1.02h-1.02zM30 3h1.02v1.02h-1.02zM31 3h1.02v1.02h-1.02zM32 3h1.02v1.02h-1.02zM33 3h1.02v1.02h-1.02zM30 4h1.02v1.02h-1.02zM30 5h1.02v1.02h-1.02zM30 6h1.02v1.02h-1.02zM36 0h1.02v1.02h-1.02zM37 0h1.02v1.02h-1.02zM38 0h1.02v1.02h-1.02zM39 0h1.02v1.02h-1.02zM36 1h1.02v1.02h-1.02zM40 1h1.02v1.02h-1.02zM36 2h1.02v1.02h-1.02zM40 2h1.02v1.02h-1.02zM36 3h1.02v1.02h-1.02zM37 3h1.02v1.02h-1.02zM38 3h1.02v1.02h-1.02zM39 3h1.02v1.02h-1.02zM36 4h1.02v1.02h-1.02zM36 5h1.02v1.02h-1.02zM36 6h1.02v1.02h-1.02zM43 0h1.02v1.02h-1.02zM44 0h1.02v1.02h-1.02zM45 0h1.02v1.02h-1.02zM42 1h1.02v1.02h-1.02zM46 1h1.02v1.02h-1.02zM42 2h1.02v1.02h-1.02zM46 2h1.02v1.02h-1.02zM42 3h1.02v1.02h-1.02zM43 3h1.02v1.02h-1.02zM44 3h1.02v1.02h-1.02zM45 3h1.02v1.02h-1.02zM46 3h1.02v1.02h-1.02zM42 4h1.02v1.02h-1.02zM46 4h1.02v1.02h-1.02zM42 5h1.02v1.02h-1.02zM46 5h1.02v1.02h-1.02zM42 6h1.02v1.02h-1.02zM46 6h1.02v1.02h-1.02zM48 0h1.02v1.02h-1.02zM49 0h1.02v1.02h-1.02zM50 0h1.02v1.02h-1.02zM51 0h1.02v1.02h-1.02zM48 1h1.02v1.02h-1.02zM52 1h1.02v1.02h-1.02zM48 2h1.02v1.02h-1.02zM52 2h1.02v1.02h-1.02zM48 3h1.02v1.02h-1.02zM49 3h1.02v1.02h-1.02zM50 3h1.02v1.02h-1.02zM51 3h1.02v1.02h-1.02zM48 4h1.02v1.02h-1.02zM52 4h1.02v1.02h-1.02zM48 5h1.02v1.02h-1.02zM52 5h1.02v1.02h-1.02zM48 6h1.02v1.02h-1.02zM49 6h1.02v1.02h-1.02zM50 6h1.02v1.02h-1.02zM51 6h1.02v1.02h-1.02zM54 0h1.02v1.02h-1.02zM54 1h1.02v1.02h-1.02zM54 2h1.02v1.02h-1.02zM54 3h1.02v1.02h-1.02zM54 4h1.02v1.02h-1.02zM54 5h1.02v1.02h-1.02zM54 6h1.02v1.02h-1.02zM55 6h1.02v1.02h-1.02zM56 6h1.02v1.02h-1.02zM57 6h1.02v1.02h-1.02zM58 6h1.02v1.02h-1.02zM60 0h1.02v1.02h-1.02zM61 0h1.02v1.02h-1.02zM62 0h1.02v1.02h-1.02zM63 0h1.02v1.02h-1.02zM64 0h1.02v1.02h-1.02zM60 1h1.02v1.02h-1.02zM60 2h1.02v1.02h-1.02zM60 3h1.02v1.02h-1.02zM61 3h1.02v1.02h-1.02zM62 3h1.02v1.02h-1.02zM63 3h1.02v1.02h-1.02zM60 4h1.02v1.02h-1.02zM60 5h1.02v1.02h-1.02zM60 6h1.02v1.02h-1.02zM61 6h1.02v1.02h-1.02zM62 6h1.02v1.02h-1.02zM63 6h1.02v1.02h-1.02zM64 6h1.02v1.02h-1.02z"/></svg><svg class="w2" viewBox="0 0 18 8" aria-hidden="true" shape-rendering="crispEdges"><path class="sh" d="M0.6 0.6h1.02v1.02h-1.02zM1.6 0.6h1.02v1.02h-1.02zM2.6 0.6h1.02v1.02h-1.02zM3.6 0.6h1.02v1.02h-1.02zM0.6 1.6h1.02v1.02h-1.02zM4.6 1.6h1.02v1.02h-1.02zM0.6 2.6h1.02v1.02h-1.02zM4.6 2.6h1.02v1.02h-1.02zM0.6 3.6h1.02v1.02h-1.02zM1.6 3.6h1.02v1.02h-1.02zM2.6 3.6h1.02v1.02h-1.02zM3.6 3.6h1.02v1.02h-1.02zM0.6 4.6h1.02v1.02h-1.02zM0.6 5.6h1.02v1.02h-1.02zM0.6 6.6h1.02v1.02h-1.02zM6.6 0.6h1.02v1.02h-1.02zM10.6 0.6h1.02v1.02h-1.02zM6.6 1.6h1.02v1.02h-1.02zM10.6 1.6h1.02v1.02h-1.02zM6.6 2.6h1.02v1.02h-1.02zM10.6 2.6h1.02v1.02h-1.02zM6.6 3.6h1.02v1.02h-1.02zM10.6 3.6h1.02v1.02h-1.02zM7.6 4.6h1.02v1.02h-1.02zM9.6 4.6h1.02v1.02h-1.02zM7.6 5.6h1.02v1.02h-1.02zM9.6 5.6h1.02v1.02h-1.02zM8.6 6.6h1.02v1.02h-1.02zM12.6 0.6h1.02v1.02h-1.02zM13.6 0.6h1.02v1.02h-1.02zM14.6 0.6h1.02v1.02h-1.02zM15.6 0.6h1.02v1.02h-1.02zM12.6 1.6h1.02v1.02h-1.02zM16.6 1.6h1.02v1.02h-1.02zM12.6 2.6h1.02v1.02h-1.02zM16.6 2.6h1.02v1.02h-1.02zM12.6 3.6h1.02v1.02h-1.02zM13.6 3.6h1.02v1.02h-1.02zM14.6 3.6h1.02v1.02h-1.02zM15.6 3.6h1.02v1.02h-1.02zM12.6 4.6h1.02v1.02h-1.02zM12.6 5.6h1.02v1.02h-1.02zM12.6 6.6h1.02v1.02h-1.02z"/><path class="fg" d="M0 0h1.02v1.02h-1.02zM1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM3 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM0 3h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM0 4h1.02v1.02h-1.02zM0 5h1.02v1.02h-1.02zM0 6h1.02v1.02h-1.02zM6 0h1.02v1.02h-1.02zM10 0h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM10 1h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM10 2h1.02v1.02h-1.02zM6 3h1.02v1.02h-1.02zM10 3h1.02v1.02h-1.02zM7 4h1.02v1.02h-1.02zM9 4h1.02v1.02h-1.02zM7 5h1.02v1.02h-1.02zM9 5h1.02v1.02h-1.02zM8 6h1.02v1.02h-1.02zM12 0h1.02v1.02h-1.02zM13 0h1.02v1.02h-1.02zM14 0h1.02v1.02h-1.02zM15 0h1.02v1.02h-1.02zM12 1h1.02v1.02h-1.02zM16 1h1.02v1.02h-1.02zM12 2h1.02v1.02h-1.02zM16 2h1.02v1.02h-1.02zM12 3h1.02v1.02h-1.02zM13 3h1.02v1.02h-1.02zM14 3h1.02v1.02h-1.02zM15 3h1.02v1.02h-1.02zM12 4h1.02v1.02h-1.02zM12 5h1.02v1.02h-1.02zM12 6h1.02v1.02h-1.02z"/></svg></h1>
+<p>Dupe, was du in der Hand hältst. Jeder Kill macht deine Waffe stärker. Und pass auf deine fünf Herzen auf.</p>
+<div class="join">
+  <div><small>Minecraft Java 1.21.11 · Server-Adresse</small><strong id="ip">jaytw.tw-easysolution.de:25579</strong></div>
+  <div class="btns"><button class="btn" id="copy" type="button" hidden>Adresse kopieren</button><a class="btn ghost" id="discord" href="https://discord.gg/SxZh8eG7dK">Discord beitreten</a></div>
+</div>
+</div></header>
+<main class="wrap">
+<style>
+.steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{counter-increment:s;border-top:4px solid var(--accent);background:var(--panel);padding:16px}
+.steps h3::before{content:counter(s) ". "}
+.steps p{margin:0;color:var(--mute);font-size:.95rem}
+</style>
+<section id="dupen">
+<h2>So wird gedupt</h2>
+<p><code>/dupe</code> kopiert den ganzen Stapel in deiner Hand, auch Shulker-Boxen samt Inhalt. Du startest mit 0 Dupes, also verkaufst du zuerst etwas.</p>
+<ol class="steps">
+<li><h3>Verkaufen</h3><p>Mit <code>/sell</code> kauft der Server deine Items und zahlt dir Dupes.</p></li>
+<li><h3>Dupen</h3><p>Einmal pro Minute. Jedes kopierte Item kostet 1 Dupe.</p></li>
+<li><h3>Ausgeben</h3><p>Im <code>/shop</code> einkaufen oder im <code>/ah</code> mit anderen Spielern handeln.</p></li>
+</ol>
+<p class="mute" style="margin-top:18px">Nebenbei bekommt jeder aktive Spieler alle 30 Sekunden einen Zufalls-Reward.</p>
+</section>
+<style>
+.ladder{list-style:none;padding:0;margin:22px 0 0}
+.ladder li{display:grid;grid-template-columns:34px 110px 1fr;gap:12px;align-items:center;padding:9px 14px;border-left:8px solid var(--c);background:var(--panel);margin-bottom:4px}
+.ladder b{color:var(--c);font-family:var(--mono)}
+.ladder .nr{font:.85rem var(--mono);color:var(--mute)}
+.god{margin-top:12px;padding:3px;background:linear-gradient(90deg,#f55,#fd5,#5f5,#5ff,#55f,#f5f)}
+.god div{background:var(--panel);padding:16px}
+.god b{font:700 1.2rem var(--mono)}
+@media(max-width:480px){.ladder li{grid-template-columns:22px 92px 1fr;font-size:.92rem;gap:8px;padding:9px 10px}}
+</style>
+<section id="waffen">
+<h2>OP Mace und OP Speer</h2>
+<p>Beim ersten Join und nach jedem Tod bekommst du beide aus Holz. Jeder Spieler-Kill mit der Waffe in der Hand hebt sie um eine Stufe. Jede Stufe bringt mehr Schaden und behält die Effekte darunter.</p>
+<ol class="ladder"><li style="--c:#B5813F"><span class="nr">1</span><b>Holz</b><span>Keine. Hier fängt jeder an.</span></li><li style="--c:#9E9E9E"><span class="nr">2</span><b>Stein</b><span>Verlangsamung</span></li><li style="--c:#E77C56"><span class="nr">3</span><b>Kupfer</b><span>Blitz (20 % Chance)</span></li><li style="--c:#ECECEC"><span class="nr">4</span><b>Eisen</b><span>Wither</span></li><li style="--c:#FFD83D"><span class="nr">5</span><b>Gold</b><span>Speed und Stärke für dich</span></li><li style="--c:#4AEDD9"><span class="nr">6</span><b>Diamant</b><span>Lebensraub</span></li><li style="--c:#B08591"><span class="nr">7</span><b>Netherit</b><span>Dunkelheit</span></li><li style="--c:#A968E8"><span class="nr">8</span><b>Obsidian</b><span>Schwäche</span></li><li style="--c:#9A9AAA"><span class="nr">9</span><b>Bedrock</b><span>Hochschleudern</span></li></ol>
+<div class="god"><div><b>✦ God Mace / God Speer ✦</b><p style="margin:6px 0 0">Alle neun Stufen einer Waffe in den Werktisch. Blitz bei jedem Treffer, Schockwelle, Resistenz und Regeneration.</p></div></div>
+<p class="mute" style="margin-top:16px">Wenn du stirbst, fallen deine verbesserten Waffen als Loot auf den Boden.</p>
+</section>
+<style>
+.hearts{display:flex;gap:8px;margin:4px 0 18px}
+.hearts svg{width:38px;height:auto;fill:var(--heart)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 28px;margin-top:20px}
+.facts p{color:var(--mute);margin:0;font-size:.95rem}
+</style>
+<section id="herzen">
+<h2>Du hast fünf Herzen</h2>
+<div class="hearts" role="img" aria-label="5 Herzen"><svg class="h" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02z"/></svg><svg class="h" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02z"/></svg><svg class="h" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02z"/></svg><svg class="h" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02z"/></svg><svg class="h" viewBox="0 0 7 6" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h1.02v1.02h-1.02zM2 0h1.02v1.02h-1.02zM4 0h1.02v1.02h-1.02zM5 0h1.02v1.02h-1.02zM0 1h1.02v1.02h-1.02zM1 1h1.02v1.02h-1.02zM2 1h1.02v1.02h-1.02zM3 1h1.02v1.02h-1.02zM4 1h1.02v1.02h-1.02zM5 1h1.02v1.02h-1.02zM6 1h1.02v1.02h-1.02zM0 2h1.02v1.02h-1.02zM1 2h1.02v1.02h-1.02zM2 2h1.02v1.02h-1.02zM3 2h1.02v1.02h-1.02zM4 2h1.02v1.02h-1.02zM5 2h1.02v1.02h-1.02zM6 2h1.02v1.02h-1.02zM1 3h1.02v1.02h-1.02zM2 3h1.02v1.02h-1.02zM3 3h1.02v1.02h-1.02zM4 3h1.02v1.02h-1.02zM5 3h1.02v1.02h-1.02zM2 4h1.02v1.02h-1.02zM3 4h1.02v1.02h-1.02zM4 4h1.02v1.02h-1.02zM3 5h1.02v1.02h-1.02z"/></svg></div>
+<p>Jeder Tod durch einen Spieler kostet ein Herz. Bei null bist du 5 Minuten gesperrt und kommst dann mit allen Herzen zurück. Ein Owner kann dich früher wiederbeleben.</p>
+<div class="facts">
+<div><h3>Alles fällt</h3><p>Beim Tod verlierst du dein ganzes Inventar.</p></div>
+<div><h3>Combat-Logger</h3><p>Nach einem Treffer bist du 20 Sekunden im Kampf. Wer dann ausloggt, stirbt.</p></div>
+<div><h3>Homes</h3><p>Bis zu 3 Homes. Vor dem Teleport 3 Sekunden stillstehen.</p></div>
+</div>
+</section>
+<style>
+table{border-collapse:collapse;width:100%;margin-top:18px}
+td{border-bottom:1px solid var(--line);padding:9px 12px 9px 0;vertical-align:top}
+</style>
+<section id="befehle">
+<h2>Befehle</h2>
+<div class="scroll"><table>
+<tr><td><code>/dupe</code></td><td>Item in der Hand kopieren, mit leerer Hand das Menü öffnen</td></tr>
+<tr><td><code>/dupe waffen</code></td><td>Alle Waffenstufen ansehen</td></tr>
+<tr><td><code>/sell</code></td><td>Items an den Server verkaufen</td></tr>
+<tr><td><code>/shop</code></td><td>Items kaufen, mit Suche</td></tr>
+<tr><td><code>/ah</code></td><td>Auktionshaus, verkaufen mit <code>/ah sell &lt;Preis&gt;</code></td></tr>
+<tr><td><code>/balance</code></td><td>Kontostand</td></tr>
+<tr><td><code>/hearts</code></td><td>Deine Herzen</td></tr>
+<tr><td><code>/sethome</code> <code>/home</code></td><td>Home setzen und hinteleportieren</td></tr>
+</table></div>
+</section>
+<section id="regeln">
+<h2>Regeln</h2>
+<ul>
+<li>Keine Hacks, keine Cheat-Clients, kein X-Ray.</li>
+<li>Keine Bugs ausnutzen. Gedupt wird nur mit <code>/dupe</code>.</li>
+<li>Keine Beleidigungen und keine Werbung im Chat.</li>
+<li>PvP ist erlaubt. Kämpfen gehört dazu.</li>
+<li>Den Anweisungen des Teams folgen.</li>
+</ul>
+</section>
+<style>
+.team{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.team li{background:var(--panel);border-left:4px solid var(--accent);padding:12px 16px}
+.team small{display:block;color:var(--mute)}.team b{font-family:var(--mono);overflow-wrap:anywhere}
+</style>
+<section id="team">
+<h2>Team</h2>
+<ul class="team"><li><small>Owner</small><b>nonick33</b></li><li><small>CoOwner</small><b>KINGPIGGY17</b></li><li><small>Management</small><b>jyle2611</b></li><li><small>Developer</small><b>Jerry</b></li><li><small>Administrator</small><b>GabiHMC</b></li><li><small>Moderator</small><b>Flamepaul</b></li><li><small>Supporter</small><b>ItzLuke</b></li><li><small>Supporter</small><b>maxim87953</b></li><li><small>Media</small><b>Lxkz_SMP</b></li></ul>
+</section>
+<section id="mitspielen">
+<h2>Mitspielen</h2>
+<ol>
+<li>Minecraft Java Edition in Version 1.21.11 starten.</li>
+<li>„Mehrspieler“ und dann „Server hinzufügen“ wählen.</li>
+<li>Die Server-Adresse von oben eintragen und beitreten.</li>
+</ol>
+</section>
+<style>
+details{border:2px solid var(--line);margin-top:14px;padding:12px 16px;font-size:.95rem}
+summary{cursor:pointer;font:700 1rem var(--mono)}
+details h3{margin-top:18px}
+.todo{background:#ffd83d;color:#241a00;padding:0 4px}
+footer{margin-top:56px;border-top:2px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:.88rem}
+footer a{margin-right:18px}
+</style>
+<section id="rechtliches">
+<details id="impressum"><summary>Impressum</summary>
+<h3>Angaben gemäß § 5 DDG</h3>
+<p>Anmol Singh<br><span class="todo">[Straße Hausnummer]</span><br><span class="todo">[PLZ Ort]</span><br>Deutschland</p>
+<h3>Kontakt</h3>
+<p>E-Mail: <a href="mailto:akame-void@gmx.de">akame-void@gmx.de</a></p>
+</details>
+<details id="datenschutz"><summary>Datenschutz (Entwurf)</summary>
+<h3>Verantwortlich</h3>
+<p>Die im Impressum genannte Person.</p>
+<h3>Diese Website</h3>
+<p>Die Seite setzt keine Cookies, nutzt kein Tracking und lädt nichts von fremden Anbietern. Unser Hoster GitHub Pages (GitHub, Inc., USA) speichert beim Aufruf technische Zugriffsdaten wie die IP-Adresse, um die Seite auszuliefern und zu schützen (Art. 6 Abs. 1 lit. f DSGVO). Speicherdauer: <span class="todo">[Dauer]</span>.</p>
+<h3>Der Minecraft-Server</h3>
+<p>Beim Spielen speichern wir Spielername, UUID, IP-Adresse (Server-Logs), Spielzeit, Kontostand, Rewards, Angebote und Transaktionen, Homes und Herzen. Das ist für den Spielbetrieb nötig (Art. 6 Abs. 1 lit. b und f DSGVO). Speicherdauer: <span class="todo">[Dauer]</span>. Hoster des Servers: <span class="todo">[Name und Anschrift]</span>.</p>
+<h3>Deine Rechte</h3>
+<p>Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen und der Verarbeitung widersprechen. Schreib dazu an die E-Mail-Adresse im Impressum. Du kannst dich auch bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+</details>
+</section>
+</main>
+<footer><div class="wrap">
+<p><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></p>
+<p>Kein offizielles Minecraft-Angebot. Nicht von Mojang oder Microsoft genehmigt und nicht mit ihnen verbunden.</p>
+</div></footer>
+<script>
+// HIER EINTRAGEN, sobald ihr sie habt:
+const SERVER_ADRESSE = "jaytw.tw-easysolution.de:25579";   // z. B. "play.eure-domain.de"
+const DISCORD_LINK = "https://discord.gg/SxZh8eG7dK";     // z. B. "https://discord.gg/abc123"
+
+if (SERVER_ADRESSE) {
+  document.getElementById("ip").textContent = SERVER_ADRESSE;
+  const button = document.getElementById("copy");
+  button.hidden = false;
+  button.addEventListener("click", function () {
+    navigator.clipboard.writeText(SERVER_ADRESSE)
+      .then(function () { button.textContent = "Kopiert"; })
+      .catch(function () { button.textContent = "Bitte von Hand kopieren"; });
+  });
+}
+if (DISCORD_LINK) {
+  const link = document.getElementById("discord");
+  link.href = DISCORD_LINK;
+  link.hidden = false;
+}
+// Fußzeilen-Links klappen den Abschnitt auf
+function openFromHash() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target && target.tagName === "DETAILS") { target.open = true; target.scrollIntoView(); }
+}
+addEventListener("hashchange", openFromHash);
+openFromHash();
+</script>
+</body>
+</html>
