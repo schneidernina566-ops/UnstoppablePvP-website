@@ -1,0 +1,30 @@
+/* Zusatzstile: Citybuild-Seite und Raster mit drei Spielmodi */
+@media (min-width:64rem){.modes3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cb-kicker{color:var(--color-accent);font-family:var(--font-display);font-weight:600;margin:0 0 .5rem;letter-spacing:.02em}
+.cb-section{padding-top:4rem;scroll-margin-top:5rem}
+.cb-section h2{font-family:var(--font-display);font-weight:700;font-size:1.9rem;line-height:1.15;margin:0 0 1rem}
+.cb-h3{font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:var(--color-accent);margin:2rem 0 .75rem}
+.cb-join{display:flex;flex-wrap:wrap;gap:1.25rem 2rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;margin-top:2rem}
+.cb-join h2{margin:0 0 .25rem!important}.cb-join p{margin:0}
+.cb-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.cb-toc{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:1.5rem;font-family:var(--font-display);font-weight:500}
+.cb-toc a{color:var(--color-soft);text-decoration:none}.cb-toc a:hover{color:var(--color-accent)}
+.cb-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.cb-grid3{grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.cb-card{background:var(--color-panel);border:1px solid #ffffff1a;border-radius:1rem;padding:1.25rem 1.35rem}
+.cb-card h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;margin:0 0 .5rem;color:#fff}
+.cb-card p{margin:0;color:#c7a6e8cc;font-size:.95rem;line-height:1.6}
+.cb-steps{list-style:none;counter-reset:cb;padding:0;margin:1.5rem 0 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.cb-steps li{counter-increment:cb;border-top:4px solid var(--color-accent);background:var(--color-panel);padding:1rem 1.1rem;border-radius:0 0 .75rem .75rem}
+.cb-steps h3{font-family:var(--font-display);font-weight:700;margin:0 0 .4rem;font-size:1.05rem}
+.cb-steps h3::before{content:counter(cb) ". ";color:var(--color-accent)}
+.cb-steps p{margin:0;color:#c7a6e8cc;font-size:.95rem}
+.cb-scroll{overflow-x:auto}
+.cb-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.cb-table th{text-align:left;font-weight:600;color:var(--color-soft);padding:.55rem .75rem;border-bottom:1px solid #c7a6e833;white-space:nowrap}
+.cb-table td{padding:.6rem .75rem;border-bottom:1px solid #c7a6e814;vertical-align:top}
+.cb-table td:first-child{white-space:nowrap}
+.cb-table tr:hover td{background:#b56bff0d}
+@media(max-width:640px){.cb-table td:first-child,.cb-table td:first-child code{white-space:normal;overflow-wrap:anywhere}.cb-table th{white-space:normal}}
+main code{font-family:var(--font-mono);color:var(--color-accent);background:#b56bff1a;border-radius:.3rem;padding:.05rem .35rem;font-size:.9em}
+.cb-table td:first-child code{white-space:nowrap}

@@ -45,9 +45,9 @@
 
   // ---- Verbindung zur vollen Website (assets/config.js) ----
   const SITE = ((window.UCB && window.UCB.site) || "").replace(/\/+$/, "");
-  const MODES = [["Normal SMP", "normal-smp"], ["Dupe SMP", "dupe-smp"], ["Citybuild", "citybuild"], ["SMP", "smp"]];
-  const MODE_NAMES = { "smp": "Unstoppable SMP", "citybuild": "Unstoppable Citybuild", "dupe-smp": "Unstoppable Dupe SMP", "normal-smp": "Unstoppable Normal SMP" };
-  const MODE_LOGOS = { "smp": "smp.png", "citybuild": "citybuild.png", "dupe-smp": "dupe-smp.png", "normal-smp": "normal-smp.png" };
+  const MODES = [["Dupe SMP", "dupe-smp"], ["Citybuild", "citybuild"], ["SMP", "smp"]];
+  const MODE_NAMES = { "smp": "Unstoppable SMP", "citybuild": "Unstoppable Citybuild", "dupe-smp": "Unstoppable Dupe SMP" };
+  const MODE_LOGOS = { "smp": "smp.png", "citybuild": "citybuild.png", "dupe-smp": "dupe-smp.png" };
   const root = (document.currentScript && document.currentScript.src ? new URL("..", document.currentScript.src).href : "");
 
   if (SITE) {
@@ -61,7 +61,7 @@
   }
 
   const dot = (el, cls) => { const d = el.querySelector("span[aria-hidden]"); if (d) d.className = "h-2.5 w-2.5 shrink-0 rounded-full " + cls; };
-  const KEY_BY_TITLE = { "Unstoppable SMP": "smp", "Unstoppable Citybuild": "citybuild", "Unstoppable Dupe SMP": "dupe-smp", "Unstoppable Normal SMP": "normal-smp" };
+  const KEY_BY_TITLE = { "Unstoppable SMP": "smp", "Unstoppable Citybuild": "citybuild", "Unstoppable Dupe SMP": "dupe-smp" };
   const modeOf = (el) => {
     for (let n = el.parentElement, depth = 0; n && depth < 8; n = n.parentElement, depth++) {
       // Spielmodus-Karte: die Überschrift nennt den Modus eindeutig.
